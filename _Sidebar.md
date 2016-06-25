@@ -1,4 +1,4 @@
-## Support `po-util`:
+## Support **`po-util`**:
 [![Donate Bitcoin](https://img.shields.io/badge/donate-bitcoin-orange.svg)](https://nrobinson2000.github.io/donate-bitcoin)
 [![Po-util Merch](https://img.shields.io/badge/po--util-merch-brightgreen.svg)](http://www.zazzle.com/po_util_shop)
 
