@@ -21,14 +21,6 @@
 * Putting your device into DFU mode and getting your device out of DFU mode
 * Quickly flashing pre-compiled code with dfu-util
 
-## Download
-
-You can download **po-util** from [GitHub](https://github.com/nrobinson2000/po-util), or install the latest version with:
-
-```
-curl po-util.com/download | bash
-```
-
 ## Examples
 
 ### Build firmware
