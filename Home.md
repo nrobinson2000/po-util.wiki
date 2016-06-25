@@ -7,6 +7,10 @@
 
 **Particle Offline Utility**, more commonly known as **po-util**, is a tool written by community member, [Nathan Robinson](https://github.com/nrobinson2000), that simplifies the installation and use of the Particle Toolchain so that new users can easily develop locally on Mac OSX and Ubuntu-based Linux Distributions.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/nrobinson2000/po-util/po-util.com/screenshots/terminal.png">
+</p>
+
 ## Features
 
 **Po-util** features commands for:
