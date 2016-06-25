@@ -1,0 +1,28 @@
+# Manual Install / Update
+You can get a copy of po-util at [the Github repository](http://github.com/nrobinson2000/po-util).  You can download it manually as a zip, unzip it into a folder, and run:
+```
+./po-util install
+```
+
+or if updating:
+```
+./po-util update
+```
+
+Alternatively, you can checkout the utility with github:
+```
+git clone https://github.com/nrobinson2000/po-util
+cd po-util
+./po-util update
+```
+
+When installing po-util, an alias is added to your `.bashrc` that allows you to run `po` from anywhere to use po-util.
+
+
+# Quick Install / Update
+```
+curl po-util.com/download | bash
+```
+Copy and paste this into your terminal.  
+
+Note: We download  everything from well known locations and Github.  While we believe this is a reasonable method as a quick start, it's always a good idea to know what is going on under the hood.  [The install script can be found on GitHub if you want to manually download and run it.](https://github.com/nrobinson2000/po-util/blob/master/download-po-util.sh)
