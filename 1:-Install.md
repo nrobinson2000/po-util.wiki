@@ -5,16 +5,11 @@ You can get a copy of po-util at [the Github repository](http://github.com/nrobi
 ```
 To setup po-util and install dependencies.
 
-or if updating:
-```
-./po-util.sh update
-```
-
-Alternatively, you can checkout the utility with github:
+Alternatively, you can clone po-util with git:
 ```
 git clone https://github.com/nrobinson2000/po-util
 cd po-util
-./po-util.sh update
+./po-util.sh install
 ```
 
 When installing po-util, an alias is added to your `.bashrc` that allows you to run `po` from anywhere to use po-util.
