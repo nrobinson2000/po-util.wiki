@@ -1,123 +1,100 @@
-Welcome to the po-util wiki!
+
+# Particle Offline Utility
 
 <p align="center" >
 <img src="http://po-util.com/logos/po-util-updated.svg" width="600px">
 </p>
-## Particle Offline Utility: The handy script for installing and using the Particle Toolchain on Ubuntu-based Distros and OSX
 
-[![Github All Releases](https://img.shields.io/github/downloads/nrobinson2000/po-util/total.svg?maxAge=2592000)](http://po-util.com)
-[![Slack Status](https://nrobinson2000.herokuapp.com/badge.svg)](https://nrobinson2000.herokuapp.com/)
-[![Donate Bitcoin](https://img.shields.io/badge/donate-bitcoin-orange.svg)](https://nrobinson2000.github.io/donate-bitcoin)
-[![GitHub issues](https://img.shields.io/github/issues/nrobinson2000/po-util.svg)](https://github.com/nrobinson2000/po-util/issues)
-[![GitHub stars](https://img.shields.io/github/stars/nrobinson2000/po-util.svg)](https://github.com/nrobinson2000/po-util/stargazers)
-[![Build Status](https://travis-ci.org/nrobinson2000/po-util.svg?branch=master)](https://travis-ci.org/nrobinson2000/po-util) [![Circle CI](https://circleci.com/gh/nrobinson2000/po-util.svg?style=svg)](https://circleci.com/gh/nrobinson2000/po-util)
+**Particle Offline Utility**, more commonly known as **po-util**, is a tool written by community member, [Nathan Robinson](https://github.com/nrobinson2000), that simplifies the installation and use of the Particle Toolchain so that new users can easily develop locally on Mac OSX and Ubuntu-based Linux Distributions.
 
-This script downloads and installs: [dfu-util](http://dfu-util.sourceforge.net/), [nodejs](https://nodejs.org/en/), [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded), [particle-cli](https://github.com/spark/particle-cli), and the [Particle Firmware source code](https://github.com/spark/firmware).
+## Features
 
-# Manual Install / Update
-You can get a copy of po-util at [the Github repository](http://github.com/nrobinson2000/po-util).  You can download it manually as a zip, unzip it into a folder, and run:
-```
-./po-util install
-```
+**Po-util** features commands for:
 
-or if updating:
-```
-./po-util update
-```
+* Installing the [ARM toolchain](https://launchpad.net/gcc-arm-embedded), [dfu-util](http://dfu-util.sourceforge.net/), [nodejs](https://nodejs.org/en/), [particle-cli](https://github.com/spark/particle-cli) and the [Particle firmware](https://github.com/spark/firmware)
+* Building firmware and saving as a binary
+* Building firmware and Flashing over USB using dfu-util
+* Initializing a directory into a project folder
+* Upgrade the System firmware on your {{device}}
+* Uploading firmware with particle-cli
+* Monitoring the serial output of your {{device}}
+* Putting your {{device}} into DFU mode and getting your {{device}} out of DFU mode
+* Quickly flashing pre-compiled code with dfu-util
 
-Alternatively, you can checkout the utility with github:
-```
-git clone https://github.com/nrobinson2000/po-util
-cd po-util
-./po-util update
-```
+## Download
 
-When installing po-util, an alias is added to your `.bashrc` that allows you to run `po` from anywhere to use po-util.
+You can download **po-util** from [GitHub](https://github.com/nrobinson2000/po-util), or install the latest version with:
 
-
-# Quick Install / Update
 ```
 curl po-util.com/download | bash
 ```
-Copy and paste this into your terminal.  
 
-Note: We download  everything from well known locations and Github.  While we believe this is a reasonable method as a quick start, it's always a good idea to know what is going on under the hood.  [The install script can be found on GitHub if you want to manually download and run it.](https://github.com/nrobinson2000/po-util/blob/master/download-po-util.sh)
+## Examples
 
-# Info
+### Build firmware
+
+{{#if photon}}
+```BASH
+po photon build
 ```
-Copyright (GPL) 2016  Nathan Robinson
+{{/if}}
 
-Usage: po DEVICE_TYPE COMMAND DEVICE_NAME
-       po DFU_COMMAND
-       po install [full_install_path]
-
-Commands:
-  install      Download all of the tools needed for development.
-               Requires sudo. You can also re-install with this command.
-               You can optionally install to an alternate location by
-               specifying [full_install_path].
-               Ex.:
-                   po install ~/particle
-
-               By default, Firmware is installed in ~/github.
-
-  build        Compile code in "firmware" subdirectory
-  flash        Compile code and flash to device using dfu-util
-  clean        Refresh all code (Run after switching device or directory)
-  init         Initialize a new po-util project
-  update       Update Particle firmware, particle-cli and po-util
-  upgrade      Upgrade system firmware on device
-  ota          Upload code Over The Air using particle-cli
-  serial       Monitor a device's serial output (Close with CRTL-A +D)
-
-DFU Commands:
-  dfu         Quickly flash pre-compiled code
-  dfu-open    Put device into DFU mode
-  dfu-close   Get device out of DFU mode
+{{#if electron}}
+```BASH
+po electron build
 ```
+{{/if}}
 
-# Tips
+### Build firmware and flash using dfu-util
 
-The three most useful commands are `build`, `flash` and `clean`. Build compiles code in a `"firmware"` subdirectory and saves it as a `.bin` file in a `"bin"` subdirectory. Flash does the same, but uploads the compiled `.bin` to your device using dfu-util. Clean refreshes the Particle firmware source code.
-
-A po-util project must be arranged like so:
-
+{{#if photon}}
+```BASH
+po photon flash
 ```
-po-util_project/
-  └ firmware/
-    └ main.cpp
-    └ lib.cpp
-    └ lib.h
+{{/if}}
+
+{{#if electron}}
+```BASH
+po electron flash
 ```
+{{/if}}
 
-Since po-util compiles `.cpp` and not `.ino` files, `#include "application.h"` must be present in your `main.cpp` file.
+### Upgrade system firmware
 
-A blank `main.cpp` would look like:
-
+{{#if photon}}
+```BASH
+po photon upgrade
 ```
-#include "application.h"
+{{/if}}
 
-void setup()
-{
-
-}
-
-void loop()
-{
-
-}
+{{#if electron}}
+```BASH
+po electron upgrade
 ```
-One of the features of po-util is that it changes the baud rate to trigger dfu mode on Particle devices from `14400` to `19200`. **The reason for this is because Linux can not easily use 14400 as a baud rate.** To enable this feature, connect your device and put it into DFU mode, and type:
+{{/if}}
 
-```
-po DEVICE_TYPE patch
+### Open serial monitor
 
-# Replace DEVICE_TYPE with either "photon" or "electron"
+```BASH
+po serial
 ```
 
-Your computer will then recompile both parts of the Particle system firmware and flash each part to your device using dfu-util.
+### Upload firmware Over the Air
 
+{{#if photon}}
+```BASH
+po photon ota YOUR_DEVICE_NAME
+```
+{{/if}}
 
-# Why I created this script
+{{#if electron}}
+```BASH
+po electron ota YOUR_DEVICE_NAME
+```
+{{/if}}
 
-I created this script because Particle does not currently have a script for easily installing the Particle Toolchain and depedencies on Linux and OSX. I created this script in order to help out other Particle users and to improve my bash scripting skills. It would be my dream come true if Particle added this script to its resources or gave it a shout out in its documentation. If that happened, I would feel very proud of myself for making a meaningful contribution.
+## Support
+
+Nathan Robinson can be contacted on the [Particle Forums](https://community.particle.io/users/nrobinson2000).
+
+He can also be contacted on his personal [Slack](http://nrobinson2000.herokuapp.com/).
