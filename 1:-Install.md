@@ -1,5 +1,5 @@
 # Manual Install / Update
-You can get a copy of po-util at [the Github repository](http://github.com/nrobinson2000/po-util).  The easiest way is to download `po-util.sh` from the link in the sidebar of this wiki  Run:
+You can get a copy of po-util at [the Github repository](http://github.com/nrobinson2000/po-util).  The easiest way is to download `po-util.sh` from the link in the sidebar of this wiki and run:
 ```
 ./po-util.sh install
 ```
