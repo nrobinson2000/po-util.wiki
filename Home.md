@@ -21,38 +21,6 @@
 * Putting your device into DFU mode and getting your device out of DFU mode
 * Quickly flashing pre-compiled code with dfu-util
 
-## Examples
-
-### Build firmware
-
-```BASH
-po DEVICE build
-```
-
-### Build firmware and flash using dfu-util
-
-```BASH
-po DEVICE flash
-```
-
-### Upgrade system firmware
-
-```BASH
-po DEVICE upgrade
-```
-
-### Open serial monitor
-
-```BASH
-po serial
-```
-
-### Upload firmware Over the Air
-
-```BASH
-po DEVICE ota YOUR_DEVICE_NAME
-```
-
 ## Support
 
 Nathan Robinson can be contacted on the [Particle Forums](https://community.particle.io/users/nrobinson2000).
