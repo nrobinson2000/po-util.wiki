@@ -33,45 +33,21 @@ curl po-util.com/download | bash
 
 ### Build firmware
 
-{{#if photon}}
 ```BASH
-po photon build
+po DEVICE build
 ```
-{{/if}}
-
-{{#if electron}}
-```BASH
-po electron build
-```
-{{/if}}
 
 ### Build firmware and flash using dfu-util
 
-{{#if photon}}
 ```BASH
-po photon flash
+po DEVICE flash
 ```
-{{/if}}
-
-{{#if electron}}
-```BASH
-po electron flash
-```
-{{/if}}
 
 ### Upgrade system firmware
 
-{{#if photon}}
 ```BASH
-po photon upgrade
+po DEVICE upgrade
 ```
-{{/if}}
-
-{{#if electron}}
-```BASH
-po electron upgrade
-```
-{{/if}}
 
 ### Open serial monitor
 
@@ -81,17 +57,9 @@ po serial
 
 ### Upload firmware Over the Air
 
-{{#if photon}}
 ```BASH
-po photon ota YOUR_DEVICE_NAME
+po DEVICE ota YOUR_DEVICE_NAME
 ```
-{{/if}}
-
-{{#if electron}}
-```BASH
-po electron ota YOUR_DEVICE_NAME
-```
-{{/if}}
 
 ## Support
 
