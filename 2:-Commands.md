@@ -1,3 +1,4 @@
+```
                                                  __      __  __
                                                 /  |    /  |/  |
           ______    ______           __    __  _██ |_   ██/ ██ |
@@ -46,3 +47,4 @@ DFU Commands:
   dfu         Quickly flash pre-compiled code
   dfu-open    Put device into DFU mode
   dfu-close   Get device out of DFU mode
+```
