@@ -5,7 +5,13 @@
 <img src="http://po-util.com/logos/po-util-updated.svg" width="600px">
 </p>
 
-**Particle Offline Utility**, more commonly known as **po-util**, is a tool written by community member, [Nathan Robinson](https://github.com/nrobinson2000), that simplifies the installation and use of the Particle Toolchain so that new users can easily develop locally on Mac OSX and Ubuntu-based Linux Distributions.
+Particle Offline Utility, pronounced **po-util**, is a script for installing and using the Particle Toolchain on Ubuntu-based distros and OSX.
+
+**Po-util** makes it easy for developers to download the Particle Toolchain and install the required dependencies to quickly begin creating projects using the Particle Platform.
+
+**Po-util** features a responsive experience, giving developers the tools they need for seamless local development. **Po-util** provides understandable commands for simplifying complex tasks like properly compiling and flashing firmware.
+
+**Po-util** downloads and installs: dfu-util, nodejs, gcc-arm-embedded, particle-cli, and the Particle Firmware source code.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/nrobinson2000/po-util/po-util.com/screenshots/terminal.png">
