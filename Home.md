@@ -14,7 +14,7 @@ Particle Offline Utility, pronounced **po-util**, is a script for installing and
 **Po-util** downloads and installs: dfu-util, nodejs, gcc-arm-embedded, particle-cli, and the Particle Firmware source code.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nrobinson2000/po-util/po-util.com/screenshots/terminal.png">
+<img src="https://raw.githubusercontent.com/nrobinson2000/po-util/master/images/po.png">
 </p>
 
 ## Features
