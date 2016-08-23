@@ -21,15 +21,15 @@ Particle Offline Utility, pronounced **po-util**, is a script for installing and
 
 **Po-util** features commands for:
 
-* Installing the [ARM toolchain](https://launchpad.net/gcc-arm-embedded), [dfu-util](http://dfu-util.sourceforge.net/), [nodejs](https://nodejs.org/en/), [particle-cli](https://github.com/spark/particle-cli) and the [Particle firmware](https://github.com/spark/firmware)
-* Building firmware and saving as a binary
-* Building firmware and Flashing over USB using dfu-util
-* Initializing a directory into a project folder
-* Upgrading the System firmware on your device
-* Uploading firmware with particle-cli
-* Monitoring the serial output of your device
-* Putting your device into DFU mode and getting your device out of DFU mode
-* Quickly flashing pre-compiled code with dfu-util
+* Installing the [ARM toolchain](https://launchpad.net/gcc-arm-embedded), [dfu-util](http://dfu-util.sourceforge.net/), [nodejs](https://nodejs.org/en/), [particle-cli](https://github.com/spark/particle-cli) and the [Particle firmware](https://github.com/spark/firmware).
+* Building firmware and saving as a binary.
+* Building firmware and Flashing over USB using dfu-util.
+* Initializing a directory into a project folder.
+* Upgrading the System firmware on your device.
+* Uploading firmware with particle-cli.
+* Monitoring the serial output of your device.
+* Putting your device into DFU mode and getting your device out of DFU mode.
+* Quickly flashing pre-compiled code with dfu-util.
 
 ## Support
 
