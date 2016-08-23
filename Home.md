@@ -25,7 +25,7 @@ Particle Offline Utility, pronounced **po-util**, is a script for installing and
 * Building firmware and saving as a binary
 * Building firmware and Flashing over USB using dfu-util
 * Initializing a directory into a project folder
-* Upgrade the System firmware on your device
+* Upgrading the System firmware on your device
 * Uploading firmware with particle-cli
 * Monitoring the serial output of your device
 * Putting your device into DFU mode and getting your device out of DFU mode
