@@ -5,4 +5,4 @@
 
 ## [Linux Guide](https://github.com/nrobinson2000/po-util/wiki/Linux-Guide)
 
-## [Troubleshooting]()
+## [Troubleshooting](https://github.com/nrobinson2000/po-util/wiki/Troubleshooting)
