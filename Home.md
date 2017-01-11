@@ -51,7 +51,7 @@ There are two versions of po-util. The first is po-util Classic, which is design
 Both versions of po-util have the same features. In December 2016, Homebrew Edition was forked from po-util in order to allow po-util to be installed with Homebrew.  The original po-util was renamed to Classic, and was made Linux exclusive. Both Classic and Homebrew Edition continue to be developed and maintained in parallel.
 
 <p align="center">
-<img src="images/po.png">
+<img src="https://raw.githubusercontent.com/nrobinson2000/po-util/master/images/po.png">
 </p>
 
 # Key Features
@@ -170,7 +170,7 @@ into dfu mode, run `po dfu-open`. To get your device out of dfu mode, run `po
 dfu-close`.
 
 <p align="center">
-<img src="images/dfu.png">
+<img src="https://raw.githubusercontent.com/nrobinson2000/po-util/master/images/dfu.png">
 </p>
 
 ### Over The Air (OTA) Uploading
