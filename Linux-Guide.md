@@ -55,7 +55,7 @@ Your computer will then build the system firmware parts and flash them to your d
 
 When your device is no longer flashing yellow, the firmware has finished upgrading.
 
-# Setting up po-util project folder
+# Setting up a po-util project folder
 
 Po-util works by keeping your projects in separate project folders on your computer. These project folders have a standard structure that allows po-util to operate properly in the project.  Below are the commands to create a project folder:
 
