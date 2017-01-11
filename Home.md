@@ -188,7 +188,7 @@ project directory.
 **NOTE: This is different from the product firmware update feature in the Particle Console because it updates the firmware of devices one at a time and only if the devices are online when the command is run.**
 
 <p align="center">
-<img src="images/ota.png">
+<img src="https://raw.githubusercontent.com/nrobinson2000/po-util/master/images/ota.png">
 </p>
 
 ### Triggering DFU mode on your Device(s)
