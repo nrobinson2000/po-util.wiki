@@ -121,4 +121,4 @@ When using po-util, you can sequentially flash to multiple devices Over The Air 
 
 # More info
 
-Po-util has its own manpage. Run `man po` to read it.  If you are still having trouble using po-util contact me on the Particle Forums or create an issue on GitHub.
+Po-util has its own manpage. Run `man po` to read it.  If you are still having trouble using po-util, contact me on the Particle Forums or create an issue on GitHub.
