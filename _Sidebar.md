@@ -3,6 +3,6 @@
 
 ## [macOS Guide](https://github.com/nrobinson2000/po-util/wiki/macOS-Guide)
 
-## [Linux Guide]()
+## [Linux Guide](https://github.com/nrobinson2000/po-util/wiki/Linux-Guide)
 
 ## [Tips](https://github.com/nrobinson2000/po-util/wiki/Tips)
