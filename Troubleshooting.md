@@ -9,8 +9,6 @@ To solve this, `cd` to your project folder and run:
 ```bash
 $ po <DEVICE-TYPE> clean
 ```
-  
-
 
 ### *My device will not automatically go into DFU mode.*
 
