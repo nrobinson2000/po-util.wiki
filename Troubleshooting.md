@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://nrobinson2000.github.io/po-util/logos/po-util-updated.svg">
+</p>
+
 Here are some solutions for some common problems that can be experienced while using po-util.
 
 ### *I am getting weird errors.*
