@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://nrobinson2000.github.io/po-util/logos/po-util-updated.svg">
+</p>
+
 # Install po-util
 
 On macOS, po-util is installed with Homebrew.  Run the following commands to install po-util:
