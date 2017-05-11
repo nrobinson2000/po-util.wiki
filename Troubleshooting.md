@@ -7,7 +7,7 @@ Whenever you change your the project folder you are working on or change the dev
 To solve this, `cd` to your project folder and run:
 
 ```bash
-$ po <DEVICE-TYPE> clean
+$ po DEVICE_TYPE clean
 ```
 
 ### *My device will not automatically go into DFU mode.*
