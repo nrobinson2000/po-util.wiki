@@ -6,7 +6,7 @@ The most secure way to install po-util is to download po-util.sh directly and ru
 
 ```bash
 $ curl -fsSLO https://raw.githubusercontent.com/nrobinson2000/po-util/master/po-util.sh
-$ chmod +x po-util.sh ; ./po-util.sh install ; . ~/.bashrc
+$ chmod +x po-util.sh ; ./po-util.sh install
 ```
 
 The quickest and easiest way to install po-util is to run this command:
@@ -20,7 +20,7 @@ You can also install po-util by cloning the GitHub repository:
 ```bash
 $ git clone https://github.com/nrobinson2000/po-util
 $ cd po-util
-$ ./po-util.sh install ; . ~/.bashrc
+$ ./po-util.sh install
 ```
 
 # Setup po-util
