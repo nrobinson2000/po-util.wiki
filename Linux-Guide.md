@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://nrobinson2000.github.io/po-util/logos/po-util-updated.svg">
+</p>
+
 # Install po-util
 
 On macOS, po-util is installed by running the installer script.  Run the following commands to install po-util:
