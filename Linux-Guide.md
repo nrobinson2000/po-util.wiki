@@ -33,7 +33,7 @@ When `po` first runs, you will be prompted with three questions.
 
 *These questions allow `po` to create your `~/.po` config file.*
 
-* The first question asks what branch, A.K.A. version, of the [Particle Firmware](https://github.com/spark/firmware) you want to use.
+* The first question asks what branch (version) of the [Particle Firmware](https://github.com/spark/firmware) you want to use.
 
 * The second question asks what baud rate you want to use to put your devices into DFU mode with.  This allows you to automatic building and flashing over USB using `dfu-util` when doing `$ po DEVICE_TYPE flash`.  Choose `default` to use the official default baud rate of `14440`, or choose `po` to use the recommended baud rate of `19200`. *This baud rate is reccomneded because `14400` is not a valid baud rate on Linux.*
 
