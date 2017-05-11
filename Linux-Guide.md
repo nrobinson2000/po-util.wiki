@@ -2,11 +2,17 @@
 
 On macOS, po-util is installed by running the installer script.  Run the following commands to install po-util:
 
-The easiest and most secure way to install po-util is to download po-util.sh directly and run it:
+The most secure way to install po-util is to download po-util.sh directly and run it:
 
 ```bash
 $ curl -fsSLO https://raw.githubusercontent.com/nrobinson2000/po-util/master/po-util.sh
 $ chmod +x po-util.sh ; ./po-util.sh install ; . ~/.bashrc
+```
+
+The quickest and easiest way to install po-util is to run this command:
+
+```
+$ bash <( curl -sL https://raw.githubusercontent.com/nrobinson2000/po-util/master/po-util.sh ) install
 ```
 
 You can also install po-util by cloning the GitHub repository:
@@ -25,7 +31,7 @@ When `po` first runs, you will be prompted with three questions.
 
 * The first question asks what branch, A.K.A. version, of the [Particle Firmware](https://github.com/spark/firmware) you want to use.
 
-* The second question asks what baud rate you want to use to put your devices into DFU mode with.  This allows you to automatic building and flashing over USB using `dfu-util` when doing `$ po <DEVICE-TYPE> flash`.  Choose `default` to use the official default baud rate of `14440`, or choose `po` to use the recommended baud rate of `19200`. *This baud rate is reccomneded because `14400` is not a valid baud rate on Linux.*
+* The second question asks what baud rate you want to use to put your devices into DFU mode with.  This allows you to automatic building and flashing over USB using `dfu-util` when doing `$ po DEVICE_TYPE flash`.  Choose `default` to use the official default baud rate of `14440`, or choose `po` to use the recommended baud rate of `19200`. *This baud rate is reccomneded because `14400` is not a valid baud rate on Linux.*
 
 * The third question asks if you want headers (`#include "Library.h"`) to be automatically added to a project's `main.cpp` whenever a library is added.
 
@@ -38,10 +44,10 @@ Once po-util is installed, you must update the system firmware on your Photon / 
 **Run:**
 
 ```bash
-$ po <DEVICE-TYPE> upgrade
+$ po DEVICE_TYPE upgrade
 ```
 
-*Replace `<DEVICE-TYPE>` with `photon`, `P1`, or `electron`.*
+*Replace `DEVICE_TYPE` with `photon`, `P1`, or `electron`.*
 
 **Put your device into DFU mode:**
 
@@ -62,7 +68,7 @@ Po-util works by keeping your projects in separate project folders on your compu
 ```bash
 $ mkdir particleProject
 $ cd particleProject
-$ po init <DEVICE-TYPE>
+$ po init DEVICE_TYPE
 ```
 
 Here is what the structure of a full project folder looks like:
@@ -92,7 +98,7 @@ Now that you have a project folder, it is easy to build the firmware locally and
 To build your project, run:
 
 ```bash
-$ po <DEVICE-TYPE> build
+$ po DEVICE_TYPE build
 ```
 
 The `firmware/` directory is compiled for the specified device and saved as a binary as `bin/firmware.bin`.
@@ -100,13 +106,13 @@ The `firmware/` directory is compiled for the specified device and saved as a bi
 To upload the binary to your device over USB run:
 
 ```bash
-$ po <DEVICE-TYPE> dfu
+$ po DEVICE_TYPE dfu
 ```
 
 You can also use:
 
 ```bash
-$ po <DEVICE-TYPE> flash
+$ po DEVICE_TYPE flash
 ```
 
 Which will build your firmware and then flash automatically over USB.
@@ -114,11 +120,11 @@ Which will build your firmware and then flash automatically over USB.
 You can also upload firmware to your device Over The Air using `particle-cli`:
 
 ```bash
-$ po <DEVICE-TYPE> ota
+$ po DEVICE_TYPE ota DEVICE_NAME
 ```
 
-When using po-util, you can sequentially flash to multiple devices Over The Air by providing the `-m` flag after `ota`.  You need to create a file called `devices.txt` with the name of each device on each line.
+When using po-util, you can sequentially flash to multiple devices Over The Air by providing the `-m` flag after `ota` instead of a device name.  You need to create a file called `devices.txt` with the name of each device on each line.
 
 # More info
 
-Po-util has its own manpage. Run `man po` to read it.  If you are still having trouble using po-util, contact me on the Particle Forums or create an issue on GitHub.
+Po-util has its own man page. Run `man po` to read it.  If you are still having trouble using po-util, contact me on the Particle Forums or create an issue on GitHub.
